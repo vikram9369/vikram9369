@@ -39,13 +39,6 @@
 
 ---
 
-## 🚀 Project
-
-🔹 Weather App  
-A weather application built using HTML, CSS, and JavaScript that fetches real-time data using an API  
-
----
-
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api?username=vikram9369&show_icons=true&theme=tokyonight&hide_border=true)<br/>
 ![](https://github-readme-streak-stats.herokuapp.com?user=vikram9369&theme=tokyonight&hide_border=true)<br/>
